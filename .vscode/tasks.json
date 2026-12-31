@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Active C++ File (MSVC Release)",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        ".vscode\\build-msvc.bat release"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "options": {
+        "env": {
+          "MSVC_SOURCE": "${file}",
+          "MSVC_OUTPUT": "${workspaceFolder}\\build\\${fileBasenameNoExtension}.exe"
+        }
+      }
+    },
+    {
+      "label": "Build Active C++ File (MSVC Debug)",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        ".vscode\\build-msvc.bat debug"
+      ],
+      "problemMatcher": "$msCompile",
+      "options": {
+        "env": {
+          "MSVC_SOURCE": "${file}",
+          "MSVC_OUTPUT": "${workspaceFolder}\\build\\${fileBasenameNoExtension}.exe"
+        }
+      }
+    }
+  ]
+}

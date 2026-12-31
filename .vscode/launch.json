@@ -1,0 +1,38 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Active C++ File (MSVC Release)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "cwd": "${fileDirname}",
+      "program": "${workspaceFolder}/build/${fileBasenameNoExtension}.exe",
+      "preLaunchTask": "Build Active C++ File (MSVC Release)"
+    },
+    {
+      "name": "Debug Active C++ File (MSVC)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "cwd": "${fileDirname}",
+      "program": "${workspaceFolder}/build/${fileBasenameNoExtension}.exe",
+      "preLaunchTask": "Build Active C++ File (MSVC Debug)"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "console": "integratedTerminal",
+      "cwd": "${fileDirname}",
+      "program": "${workspaceFolder}/build/${fileBasenameNoExtension}.exe",
+      "preLaunchTask": "Build Active C++ File (MSVC Release)"
+    }
+  ]
+}
