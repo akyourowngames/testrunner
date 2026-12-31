@@ -29,6 +29,5 @@ On Windows: .\testrunner.exe
 
 ## Journal
 
-Building this stage by stage, typing every line myself. Stage 1 taught me ifstream and getline. Stage 2 taught me reading two files together in one loop. Stage 3 taught me catching missing lines and printing a final verdict. The goal: a runner I actually use for IOI practice, shipped for Hack Club Molten.
-
+I am building this stage by stage so I can learn myself and get myself ready for competitive programming and for IOI. Each stage teaching me something new and how DSA is quite important not quite it is important to build and scale products. For today it just built foundation of my simple test runner.
 Built by Krish Verma.
