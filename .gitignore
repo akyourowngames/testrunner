@@ -3,3 +3,11 @@
 /input.txt
 /int.txt
 /quiz.cpp
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.o
+/result.txt
+/output.txt
+/vs_path.txt
